@@ -1,9 +1,9 @@
 CommitID,LocalRepoName,TargetDirectory
-4ff08ddd503642a3f9930d1980279d28200c6120,units.amounts,lib\vs\core
+04cf45a6f501243bb86c55b77de46363c89f88fe,units.amounts,lib\vs\core
 c323679a76f60a8fcec1718f9533b9db63f019f4,enums,lib\vs\core
-fe167b5a64060822c686d11f174e455603648699,json,lib\vs\core
+5684e2d28ab1079f6b82e80485ec28e67b4afc72,json,lib\vs\core
 fc3b76b543449f81149faa46d07f295107e6f60c,tracing,lib\vs\core
-a9d3398c9b443141de30679ebcf4bc22b7686459,std,lib\vs\core
+beda66407b5593132aec035d04f9c3a88c5a1afc,std,lib\vs\core
 fc3b76b543449f81149faa46d07f295107e6f60c,tracing,lib\vs\core
-07d549fe5a4dbeb0611a48442418dd648d12b08a,vi,lib\vs\vi
-8ae99d4f83f21dcdfbe7cbe7a9cab9907f4bc609,ide,lib\vs\core
+69f3028488f2dfbc8a0a2a85bbc316ddafb5555b,vi,lib\vs\vi
+1a91cd4c4c556ed3f6cb900f0ce7474b2e65560c,ide,lib\vs\core
