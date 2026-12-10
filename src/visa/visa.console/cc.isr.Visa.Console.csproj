@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net48;net10.0-windows</TargetFrameworks>
+    <TargetFrameworks>net48;net11.0-windows</TargetFrameworks>
     <LangVersion>preview</LangVersion>
 
     <OutputType>WinExe</OutputType>
@@ -113,7 +113,7 @@
   <PropertyGroup>
     <!-- WiX Toolset; See https://github.com/wixtoolset/issues/issues/5705
     See also Get Target Path below. -->
-    <_InstallerTargetFramework>net10.0-windows</_InstallerTargetFramework>
+    <_InstallerTargetFramework>net11.0-windows</_InstallerTargetFramework>
   </PropertyGroup>
     
   <Target Name="GetTargetPath" Returns="@(_FakeOutputPath)">
